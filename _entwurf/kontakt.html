@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kontakt · Honesta Treuhand AG</title>
+<meta name="description" content="Kontakt und Anfahrt zur Honesta Treuhand AG, Weinbergstrasse 79, 8006 Zürich.">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg viewBox='0 0 40 30' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='6' height='30' rx='3' fill='%231f2a2e'/><rect x='34' y='0' width='6' height='30' rx='3' fill='%231f2a2e'/><rect x='9' y='0' width='22' height='13.5' rx='3' fill='%235fae97'/><rect x='9' y='16.5' width='22' height='13.5' rx='3' fill='%235fae97'/></svg>">
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="index.html"><svg viewBox="0 0 40 30" aria-hidden="true"><rect x="0" y="0" width="6" height="30" rx="3" fill="#1f2a2e"/><rect x="34" y="0" width="6" height="30" rx="3" fill="#1f2a2e"/><rect x="9" y="0" width="22" height="13.5" rx="3" fill="#5fae97"/><rect x="9" y="16.5" width="22" height="13.5" rx="3" fill="#5fae97"/></svg><span>Honesta<small>Treuhand AG · Zürich</small></span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menü</button>
+    <nav class="nav" id="nav" aria-label="Hauptnavigation"><ul><li><a href="index.html">Portrait</a></li><li><a href="index.html#dienstleistungen">Dienstleistungen</a></li><li><a href="kontakt.html" aria-current="page">Kontakt</a></li></ul></nav>
+  </div>
+</header>
+<main id="inhalt">
+<section class="hero hero-small">
+  <div class="container">
+    <p class="breadcrumb"><a href="index.html">Startseite</a> / Kontakt</p>
+    <h1>Kontakt</h1>
+    <p class="lead">Gerne stehen wir Ihnen unter folgenden Koordinaten zur Verfügung.</p>
+  </div>
+</section>
+<section>
+  <div class="container contact-grid">
+    <div>
+      <h2>Adresse</h2>
+      <p><strong>Honesta Treuhand AG</strong><br>Weinbergstrasse 79<br>8006 Zürich</p>
+      <p>Telefon <a href="tel:+41443657070">+41 44 365 70 70</a><br>E-Mail <a href="mailto:info@honesta.ch">info@honesta.ch</a></p>
+
+      <div class="map" id="karte">
+        <div class="map-consent">
+          <p><strong>Weinbergstrasse 79, 8006 Zürich</strong><br>zwischen Central und Schaffhauserplatz</p>
+          <button type="button" class="btn" id="karte-laden">Karte anzeigen</button>
+          <p class="small">Beim Anzeigen wird die Karte von OpenStreetMap geladen. <a href="https://www.openstreetmap.org/?mlat=47.38356&amp;mlon=8.54311#map=17/47.38356/8.54311" target="_blank" rel="noopener">In neuem Fenster öffnen</a></p>
+        </div>
+      </div>
+    </div>
+
+    <div id="formular">
+      <h2>Nachricht senden</h2>
+      <p class="form-status ok" hidden id="status-ok">Vielen Dank. Ihre Nachricht wurde gesendet, wir melden uns bei Ihnen.</p>
+      <p class="form-status fehler" hidden id="status-fehler">Die Nachricht konnte nicht gesendet werden. Bitte prüfen Sie Ihre Angaben oder schreiben Sie uns direkt an info@honesta.ch.</p>
+      <form class="form" action="kontakt.php" method="post">
+        <label>Name<input type="text" name="name" required maxlength="200" autocomplete="name"></label>
+        <label>E-Mail<input type="email" name="email" required maxlength="200" autocomplete="email"></label>
+        <label>Nachricht<textarea name="nachricht" rows="6" required maxlength="5000"></textarea></label>
+        <label class="hp" aria-hidden="true">Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+        <input type="hidden" name="t" id="t">
+        <p class="small">Ihre Angaben verwenden wir nur zur Beantwortung Ihrer Anfrage. Mehr dazu im <a href="impressum.html#datenschutz">Datenschutz</a>.</p>
+        <button class="btn" type="submit">Senden</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="section-alt">
+  <div class="container grid-2">
+    <div>
+      <h2>Anreise</h2>
+      <h3>Öffentliche Verkehrsmittel</h3>
+      <p>Die Tramhaltestelle «Sonneggstrasse» der Linien 7 und 15 befindet sich praktisch vor dem Haus. Für die Routenplanung empfehlen wir den <a href="https://www.zvv.ch" target="_blank" rel="noopener">Fahrplan des ZVV</a>.</p>
+      <h3>Auto</h3>
+      <p>Für unsere Klienten sind Parkplätze vor dem Haus reserviert.</p>
+      <ul class="plain">
+        <li><strong>A1 von St. Gallen/Winterthur:</strong> Ausfahrt Schöneich – Milchbuck – Schaffhauserplatz – Weinbergstrasse</li>
+        <li><strong>A1 von Bern/Basel:</strong> Ausfahrt Zürich Hardturm – Escher-Wyss-Platz/Rosengartenstrasse – Unterstrass – Schaffhauserplatz – Weinbergstrasse</li>
+      </ul>
+    </div>
+    <figure class="house">
+      <img src="assets/img/haus.jpg" alt="Sitz der Honesta Treuhand AG an der Weinbergstrasse 79" width="180" height="208">
+      <figcaption>Sitz der Honesta Treuhand AG</figcaption>
+    </figure>
+  </div>
+</section>
+<script>
+(function () {
+  var t = document.getElementById('t'); if (t) t.value = Date.now();
+  var s = new URLSearchParams(location.search).get('status');
+  if (s === 'ok') document.getElementById('status-ok').hidden = false;
+  if (s === 'fehler') document.getElementById('status-fehler').hidden = false;
+  document.getElementById('karte-laden').addEventListener('click', function () {
+    var f = document.createElement('iframe');
+    f.title = 'Karte: Weinbergstrasse 79, 8006 Zürich';
+    f.loading = 'lazy';
+    f.src = 'https://www.openstreetmap.org/export/embed.html?bbox=8.5375%2C47.3805%2C8.5487%2C47.3866&layer=mapnik&marker=47.38356%2C8.54311';
+    var k = document.getElementById('karte'); k.innerHTML = ''; k.appendChild(f);
+  });
+})();
+</script>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="cols">
+      <div>
+        <h4>Honesta Treuhand AG</h4>
+        <p>Weinbergstrasse 79<br>8006 Zürich</p>
+      </div>
+      <div>
+        <h4>Kontakt</h4>
+        <ul>
+          <li><a href="tel:+41443657070">+41 44 365 70 70</a></li>
+          <li><a href="mailto:info@honesta.ch">info@honesta.ch</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Dienstleistungen</h4>
+        <ul><li><a href="steuerrecht.html">Steuerrecht</a></li><li><a href="gesellschaftsrecht.html">Gesellschaftsrecht</a></li><li><a href="wirtschaftspruefung.html">Wirtschaftsprüfung</a></li><li><a href="zivilrecht.html">Zivilrecht</a></li><li><a href="immobilien.html">Immobilien</a></li><li><a href="vermoegensverwaltung.html">Vermögensverwaltung</a></li></ul>
+      </div>
+      <div>
+        <h4>Mitglied</h4>
+        <img src="assets/img/treuhandkammer.png" alt="Treuhand-Kammer" width="143" height="12">
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© <span id="jahr">2026</span> Honesta Treuhand AG · Seit 1960 in Zürich</span>
+      <a href="impressum.html">Impressum &amp; Datenschutz</a>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/main.js"></script>
+<script>document.getElementById('jahr').textContent = new Date().getFullYear();</script>
+</body>
+</html>
