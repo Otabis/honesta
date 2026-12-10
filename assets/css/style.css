@@ -216,3 +216,4 @@ button.btn { border: 0; cursor: pointer; font: inherit; font-weight: 500; }
 /* Dienstleistungs-Karten: "Mehr erfahren" immer unten bündig */
 a.card { display: flex; flex-direction: column; height: 100%; }
 .card .more { margin-top: auto; padding-top: 1rem; }
+.grid-3 { grid-auto-rows: 1fr; }
