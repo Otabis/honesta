@@ -212,3 +212,7 @@ a.card:hover { border-color: var(--teal); transform: translateY(-2px); box-shado
 .house figcaption { font-size: .9rem; color: var(--muted); }
 button.btn { border: 0; cursor: pointer; font: inherit; font-weight: 500; }
 .credit .otabis-logo { height: 48px; width: auto; }
+
+/* Dienstleistungs-Karten: "Mehr erfahren" immer unten bündig */
+a.card { display: flex; flex-direction: column; height: 100%; }
+.card .more { margin-top: auto; padding-top: 1rem; }
