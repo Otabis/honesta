@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /alte_webseite/
+Disallow: /kontakt.php

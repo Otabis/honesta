@@ -1,0 +1,9 @@
+# Archiv der alten Website: nicht in Suchmaschinen aufnehmen
+<IfModule mod_headers.c>
+  Header always set X-Robots-Tag "noindex, nofollow"
+</IfModule>
+Options -Indexes
+# Alte Seiten brauchen Inline-Skripte: lockere CSP nur hier
+<IfModule mod_headers.c>
+  Header always set Content-Security-Policy "default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; frame-ancestors 'self'; object-src 'none'"
+</IfModule>
